@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/jdrichardsappacad/mod-5-extra-resources/main/assets/dbschemas/evernote.jpg)
+![](<iframe width="560" height="315" src='https://dbdiagram.io/embed/6160c081940c4c4eec8c9a28'> </iframe>)
 
 ## Users
 | **column name**     | **data type** | **details**               |
@@ -15,7 +15,7 @@
 | id              | integer   | not null, primary key |
 | userId          | integer   | not null, foreign key |
 | notebookId      | integer   | not null, foreign key |
-| title           | varchar   | not null              |
+| title           | string    | not null              |
 | content         | text      | not null              |
 * `userId` references `users` table
 * `notebookId` references the 'notebook'table
@@ -26,5 +26,5 @@
 |-----------------|-----------|-----------------------|
 | id              | integer   | not null, primary key |
 | userId          | integer   | not null, foreign key |
-| title           | varchar   | not null              |
+| title           | string    | not null              |
 * `userId` references `users` table
