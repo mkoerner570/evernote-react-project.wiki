@@ -1,4 +1,4 @@
-![](https://dbdiagram.io/d/6160c081940c4c4eec8c9a28)
+![](file:///Users/maxkoerner/Desktop/Screen%20Shot%202021-10-08%20at%206.15.22%20PM.png)
 
 ## Users
 | **column name**     | **data type** | **details**               |
