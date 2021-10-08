@@ -1,4 +1,4 @@
-![](<iframe width="560" height="315" src='https://dbdiagram.io/embed/6160c081940c4c4eec8c9a28'> </iframe>)
+
 
 ## Users
 | **column name**     | **data type** | **details**               |
