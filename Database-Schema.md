@@ -1,4 +1,4 @@
-![](file:///Users/maxkoerner/Desktop/Screen%20Shot%202021-10-08%20at%206.15.22%20PM.png)
+![](https://imgur.com/wkJCjtc)
 
 ## Users
 | **column name**     | **data type** | **details**               |
