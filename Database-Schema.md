@@ -1,4 +1,4 @@
-![](https://imgur.com/wkJCjtc)
+![Imgur](https://i.imgur.com/wkJCjtc.png)
 
 ## Users
 | **column name**     | **data type** | **details**               |
